@@ -1,0 +1,30 @@
+appId: com.trackstar.app
+productName: TrackStar
+copyright: Copyright © 2025 TrackStar
+
+files:
+  - dist/**/*
+  - electron-main.cjs
+  - public/icon-512.png
+  - package.json
+
+directories:
+  output: release
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: public/icon-512.png
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: TrackStar
+
+mac:
+  target: dmg
+  icon: public/icon-512.png
+  category: public.app-category.health-fitness

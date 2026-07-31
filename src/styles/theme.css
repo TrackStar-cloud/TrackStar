@@ -1,0 +1,80 @@
+:root {
+  /* ── Background ── */
+  --bg-base: #0d1117;
+  --bg-card: #161b22;
+  --bg-card-hover: #1c2330;
+  --bg-input: #0d1117;
+  --bg-subtle: #21262d;
+
+  /* ── Border ── */
+  --border-default: #30363d;
+  --border-subtle: #21262d;
+  --border-muted: #484f58;
+
+  /* ── Text ── */
+  --text-primary: #e6edf3;
+  --text-secondary: #b1bac4;
+  --text-muted: #7d8590;
+  --text-dim: #484f58;
+
+  /* ── Accent colors ── */
+  --accent-green: #00d26a;
+  --accent-green-dim: rgba(0, 210, 106, 0.12);
+  --accent-green-border: rgba(0, 210, 106, 0.35);
+  --accent-green-text: #4ade80;
+
+  --accent-cyan: #00d4c8;
+  --accent-cyan-dim: rgba(0, 212, 200, 0.12);
+
+  /* Logo gradient — teal to green, matching TrackStar_Logo.png */
+  --accent-gradient: linear-gradient(135deg, #00d4c8 0%, #00d26a 100%);
+  --accent-gradient-glow: 0 0 24px rgba(0, 212, 200, 0.2), 0 0 48px rgba(0, 210, 106, 0.1);
+
+  --accent-yellow: #f0a500;
+  --accent-yellow-dim: rgba(240, 165, 0, 0.12);
+  --accent-yellow-text: #fbbf24;
+
+  --accent-blue: #58a6ff;
+  --accent-blue-dim: rgba(88, 166, 255, 0.12);
+
+  --accent-red: #f85149;
+  --accent-red-dim: rgba(248, 81, 73, 0.12);
+
+  --accent-purple: #bc8cff;
+  --accent-purple-dim: rgba(188, 140, 255, 0.12);
+
+  --accent-orange: #ff8c42;
+  --accent-orange-dim: rgba(255, 140, 66, 0.12);
+
+  /* ── Typography ── */
+  --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── Spacing ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* ── Radius ── */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-glow-green: 0 0 20px rgba(0, 210, 106, 0.15);
+  --shadow-glow-yellow: 0 0 20px rgba(240, 165, 0, 0.15);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.4);
+
+  /* ── Layout ── */
+  --header-height: 56px;
+  --bottom-nav-height: 56px;
+  --page-max-width: 1100px;
+  --page-padding: 28px;
+}

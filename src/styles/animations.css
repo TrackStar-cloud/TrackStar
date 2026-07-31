@@ -1,0 +1,122 @@
+/* ── Entrance ── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInBottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Looping ── */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 210, 106, 0.2); }
+  50%       { box-shadow: 0 0 20px rgba(0, 210, 106, 0.5); }
+}
+
+@keyframes checkBounce {
+  0%   { transform: scale(0); }
+  60%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes progressFill {
+  from { width: 0; }
+}
+
+/* ── Utility classes ── */
+.animate-fadeInUp    { animation: fadeInUp 0.25s ease forwards; }
+.animate-fadeIn      { animation: fadeIn   0.2s  ease forwards; }
+.animate-scaleIn     { animation: scaleIn  0.2s  ease forwards; }
+.animate-slideInRight { animation: slideInRight 0.25s ease forwards; }
+.animate-slideInBottom { animation: slideInBottom 0.3s ease forwards; }
+.animate-pulse       { animation: pulse    1.5s  ease-in-out infinite; }
+.animate-spin        { animation: spin     1s    linear infinite; }
+.animate-glowPulse   { animation: glowPulse 2s   ease-in-out infinite; }
+.animate-checkBounce { animation: checkBounce 0.3s ease forwards; }
+
+/* ── Stagger helpers ── */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+
+/* ── Transition presets ── */
+.transition-fast   { transition: all 0.1s ease; }
+.transition-base   { transition: all 0.2s ease; }
+.transition-slow   { transition: all 0.35s ease; }
+.transition-colors { transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+
+/* ── Page enter ── */
+.page-enter {
+  animation: fadeInUp 0.25s ease forwards;
+}
+
+/* ── Skeleton loading ── */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-card) 25%,
+    var(--bg-subtle) 50%,
+    var(--bg-card) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
